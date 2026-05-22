@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>产品详情 | 明华澳汉</title>
+    <link rel="icon" href="./assets/brand/favicon.png" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./product.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./index.html#top" aria-label="明华澳汉首页">
+        <img src="./assets/brand/mw-logo.png" alt="M&W 明华澳汉" />
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="./index.html#products">产品中心</a>
+        <a href="./index.html#solutions">解决方案</a>
+        <a href="./index.html#capabilities">研发制造</a>
+        <a href="./index.html#cases">案例资质</a>
+        <a href="./index.html#about">关于我们</a>
+        <a href="./index.html#contact">联系我们</a>
+      </nav>
+    </header>
+
+    <main class="product-page">
+      <section class="product-detail-hero" id="productHero"></section>
+
+      <section class="product-detail-tabs">
+        <div class="detail-tablist" role="tablist" aria-label="产品详情栏目">
+          <button type="button" class="detail-tab is-active" data-tab="description">产品描述</button>
+          <button type="button" class="detail-tab" data-tab="specs">规格参数</button>
+          <button type="button" class="detail-tab" data-tab="structure">产品结构</button>
+          <button type="button" class="detail-tab" data-tab="downloads">相关下载</button>
+        </div>
+        <div class="detail-panel is-active" id="description"></div>
+        <div class="detail-panel" id="specs"></div>
+        <div class="detail-panel" id="structure"></div>
+        <div class="detail-panel" id="downloads"></div>
+      </section>
+
+      <section class="related-products" id="relatedProducts"></section>
+    </main>
+
+    <script src="./cms-store.js"></script>
+    <script src="./product-data.js"></script>
+    <script src="./product.js"></script>
+  </body>
+</html>

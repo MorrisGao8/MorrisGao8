@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>明华澳汉网站后台 | 图片管理</title>
+    <link rel="icon" href="./assets/brand/favicon.png" />
+    <link rel="stylesheet" href="./admin.css" />
+  </head>
+  <body>
+    <div class="admin-shell">
+      <aside class="admin-sidebar" aria-label="后台主导航">
+        <div class="admin-brand">
+          <img src="./assets/brand/mw-logo.png" alt="M&W 明华澳汉" />
+          <span>网站后台</span>
+        </div>
+        <nav class="admin-nav">
+          <a class="is-active" href="#images">栏目内容</a>
+          <a href="#images">图片管理</a>
+          <a href="#preview">前台预览</a>
+          <a href="./index.html" target="_blank" rel="noreferrer">打开官网</a>
+        </nav>
+      </aside>
+
+      <aside class="section-sidebar" aria-label="栏目列表">
+        <button type="button" class="section-tab is-active" data-group="all">全部图片</button>
+        <button type="button" class="section-tab" data-group="首页首屏">首页首屏</button>
+        <button type="button" class="section-tab" data-group="产品中心">产品中心</button>
+      </aside>
+
+      <main class="admin-main">
+        <header class="admin-topbar">
+          <div>
+            <p class="breadcrumb">首页 / 网站管理 / 栏目内容 / 图片管理</p>
+            <h1>图片管理</h1>
+          </div>
+          <div class="topbar-actions">
+            <a class="ghost-button" href="./index.html" target="_blank" rel="noreferrer">打开前台</a>
+            <button type="button" class="danger-button" id="resetAll">恢复全部默认</button>
+          </div>
+        </header>
+
+        <section class="admin-summary" aria-label="编辑状态">
+          <article>
+            <span>可编辑图片位</span>
+            <strong id="slotCount">0</strong>
+          </article>
+          <article>
+            <span>已自定义图片</span>
+            <strong id="customCount">0</strong>
+          </article>
+          <article>
+            <span>保存状态</span>
+            <strong id="saveStatus">已同步</strong>
+          </article>
+        </section>
+
+        <section class="content-panel" id="images">
+          <div class="panel-toolbar">
+            <div>
+              <h2>栏目图片</h2>
+              <p>上传新图片后，右侧前台预览会自动刷新；已打开的前台页面也会同步更新。</p>
+            </div>
+            <label class="search-box">
+              <span>搜索</span>
+              <input id="searchInput" type="search" placeholder="输入图片名称或栏目" />
+            </label>
+          </div>
+
+          <div class="image-list" id="imageList" aria-live="polite"></div>
+        </section>
+
+        <section class="preview-panel" id="preview">
+          <div class="panel-toolbar">
+            <div>
+              <h2>前台实时预览</h2>
+              <p>这里直接连接当前官网首页，后台换图后可立即查看效果。</p>
+            </div>
+            <button type="button" class="ghost-button" id="refreshPreview">刷新预览</button>
+          </div>
+          <iframe class="site-preview" id="sitePreview" src="./index.html" title="明华澳汉官网预览"></iframe>
+        </section>
+      </main>
+    </div>
+
+    <script src="./cms-store.js"></script>
+    <script src="./admin.js"></script>
+  </body>
+</html>
